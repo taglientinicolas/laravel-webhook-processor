@@ -1,0 +1,16 @@
+{
+  "id": "evt_01HXN3K7VWPQR8TZBY4MFGC9D",
+  "type": "payment.succeeded",
+  "created": 1710000000,
+  "data": {
+    "object": {
+      "id": "pay_01HXN3K7VWPQR8TZBY4MFGC9E",
+      "amount": 4999,
+      "currency": "usd",
+      "status": "succeeded",
+      "metadata": {
+        "order_id": "1042"
+      }
+    }
+  }
+}
